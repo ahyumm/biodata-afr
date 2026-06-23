@@ -1,0 +1,276 @@
+
+html {
+    scroll-behavior: smooth; /* Biar pas diklik, efek scroll-nya mulus, ga langsung loncat */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333333;
+    background-color: #fafafa;
+    /* Catatan: Jangan kasih 'overflow-x: hidden' di sini ya, biar navbarmu bisa nempel pas di-scroll */
+}
+
+/* Biar foto-foto otomatis melengkung sudutnya */
+img {
+    border-radius: 12px !important;
+}
+
+/* Kotak gelap wadah detail kesukaan */
+.card-detail-dark {
+    background-color: #262626;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px !important;
+    padding: 20px !important; /* Jarak dalem kotak biar ga kesempitan */
+    margin-top: 25px !important;   /* Jarak dari tombol atasnya */
+    margin-bottom: 25px !important;/* Jarak ke bawah */
+}
+
+/* Mengatur kelengkungan item kartu di dalam kotak gelap */
+.card-detail-dark .card, 
+.card-detail-dark div[class*="card"] {
+    border-radius: 12px !important;
+    overflow: hidden;
+    margin-bottom: 15px !important;
+}
+
+/* Khusus foto yang ada di bagian hobi */
+.custom-img-detail {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px !important;
+    margin-top: 15px !important;
+    margin-bottom: 10px !important;
+}
+
+/* Mengatur jarak atas-bawah navbar biar pas */
+.navbar, nav {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+
+/* Mengatur semua tombol biar sudutnya tumpul/aesthetic */
+.btn-category-dark, .hero .btn, .btn {
+    border-radius: 10px !important; 
+    padding: 12px 24px !important;  
+    margin-top: 10px !important;    
+    margin-bottom: 10px !important;
+}
+
+/* Desain khusus tombol kategori versi gelap */
+.btn-category-dark {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.25s ease; /* Biar pas di-hover ada efek animasinya */
+}
+
+/* Efek pas tombol kategori gelap disorot mouse */
+.btn-category-dark:hover {
+    background-color: #ffffff;
+    color: #1a1a1a;
+    border-color: #ffffff;
+}
+
+/* Jarak aman antar section/bagian biar ga terlalu nempel */
+section, .py-5 {
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
+}
+
+/* Judul per bagian */
+.section-title {
+    position: relative;
+    padding-bottom: 20px !important;
+    margin-top: 35px !important;
+    margin-bottom: 50px !important; 
+}
+
+/* Garis bawah hiasan di bawah judul */
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background-color: #ffffff !important;
+}
+
+/* Bagian pembuka paling atas (Hero) */
+.hero {
+    min-height: 100vh; /* Tingginya semonitor penuh */
+    position: relative;
+}
+
+/* Efek gelap transparan di atas foto background hero */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+.title-hero {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.subtitle-hero {
+    font-size: 0.9rem;
+    letter-spacing: 4px;
+    font-weight: 500;
+    color: #e0e0e0;
+}
+
+/* Khusus tombol yang ada di bagian hero biar bentuknya kapsul */
+.hero .btn {
+    border-radius: 30px !important; 
+    margin-top: 30px !important;
+}
+
+.hero .btn:hover {
+    background-color: #ffffff;
+    color: #000000 !important;
+}
+
+/* Bingkai bulat buat foto profil utama */
+.profile-frame {
+    width: 160px; 
+    height: 160px;
+    border-radius: 50% !important; 
+    padding: 6px;
+    background: linear-gradient(135deg, #555, #222);
+    display: inline-block;
+    margin-top: 45px !important;
+    margin-bottom: 45px !important;
+}
+
+/* Mengatur foto profil biar pas di tengah bingkai bulat */
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50% !important;
+    border: 3px solid #1a1a1a;
+}
+
+/* Garis pembatas kecil aesthetic */
+.style-divider {
+    width: 50px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 30px auto !important;
+}
+
+/* Wadah tabel biodata biar melengkung putih */
+.table-responsive {
+    padding: 30px !important;
+    background: #ffffff;
+    border-radius: 14px !important; 
+    margin-bottom: 45px !important;
+}
+
+/* Label sebelah kiri di dalam tabel */
+.font-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0 !important;
+}
+
+/* Isi teks sebelah kanan di dalam tabel */
+.font-value {
+    font-size: 0.95rem;
+    padding-left: 10px;
+    color: #555555;
+}
+
+/* Garis tipis pembatas baris tabel */
+.custom-table tr {
+    border-bottom: 1px solid #f1f1f1 !important;
+}
+
+.custom-table tr:last-child {
+    border-bottom: none !important;
+}
+
+.custom-table td {
+    border: none !important;
+}
+
+/* Mengatur spasi di area section kontak */
+#kontak, section.kontak-section { 
+    margin-top: 60px !important; 
+    padding-top: 40px !important;
+}
+
+/* Mengatur kolom input form kontak biar melengkung tumpul */
+.form-control, input[type="text"], input[type="email"], textarea {
+    border-radius: 12px !important; 
+    padding: 12px 15px !important;  
+    border: 1px solid #e0e0e0 !important;
+}
+
+/* Mengatur wadah form/bayangan biar melengkung lembut */
+.form-container, div[class*="shadow"] {
+    border-radius: 16px !important; 
+}
+
+/* KHUSUS ATURAN LAYAR HP / TABLET (Mulai dari sini) */
+@media (max-width: 991.98px) {
+  /* Membuat menu dropdown navbar melayang putih di HP */
+  .bg-white-mobile {
+    background-color: #ffffff !important;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    position: absolute;
+    right: 15px; /* Jarak aman dari kanan layar HP */
+    top: 100%;   /* Muncul pas di bawah tombol menu */
+    width: 260px;
+    z-index: 999999 !important; /* Biar kodenya paling depan, ga ketutupan elemen lain */
+    pointer-events: auto !important; /* WAJIB: Biar menunya bisa direspon/diklik jari di HP */
+  }
+  
+  /* Mengubah warna teks menu jadi gelap pas di HP biar kelihatan di latar putih */
+  .nav-link-custom {
+    color: #2b2b2b !important;
+    font-size: 0.95rem;
+    display: block;
+    width: 100%;
+  }
+  
+  /* Efek pas menu di HP disentuh jari */
+  .nav-link-custom:hover {
+    background-color: #f1f3f9 !important;
+    color: #110724 !important;
+  }
+}
+
+/* KHUSUS ATURAN LAYAR LAPTOP / DESKTOP */
+@media (min-width: 992px) {
+  /* Mengatur warna teks menu jadi putih agak transparan di laptop */
+  .nav-link-custom {
+    color: rgba(255, 255, 255, 0.75) !important;
+    transition: all 0.2s ease-in-out;
+  }
+  /* Pas disorot mouse, warnanya berubah jadi putih terang */
+  .nav-link-custom:hover {
+    color: #ffffff !important;
+  }
+}
